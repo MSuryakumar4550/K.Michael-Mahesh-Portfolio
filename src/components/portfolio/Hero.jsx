@@ -14,7 +14,7 @@ export function Hero() {
           backgroundImage: `linear-gradient(90deg, rgba(4, 75, 145, 0.90), rgba(4, 75, 145, 0.68)), url(${bannerImg})` 
         }}
       >
-        <div className="max-w-7xl mx-auto px-6 py-16 md:py-24">
+        <div className="max-w-7xl mx-auto px-6 pt-28 pb-16 md:py-24">
           <div className="grid grid-cols-1 md:grid-cols-[210px_1fr] gap-9 md:gap-[36px] items-center text-center md:text-left">
             
             {/* Profile Photo Box */}
